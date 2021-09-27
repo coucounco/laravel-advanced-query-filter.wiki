@@ -13,3 +13,4 @@ composer require rohsyl/laravel-advanced-query-filter
 # Usage
 
 See :
+[1. Create a new AQF](1.-Create-a-new-AQF)
